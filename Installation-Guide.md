@@ -1,5 +1,7 @@
 # Installation
 Hello! I'm assuming you have your terminal open. If you don't,  please open your terminal!
+
+
 (NOTE: THIS IS BASED OFF OF HOW A LINUX USER WOULD DO IT, IF YOU ARE WINDOWS OR MAX, PLEASE SEARCH UP HOW TO INSTALL GIT AND PYTHON ON WINDOWS OR MAC)
 
 ## 1.
