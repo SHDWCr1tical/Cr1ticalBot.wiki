@@ -1,1 +1,1 @@
-Welcome to the Cr1ticalBot wiki!
+Please go to the "Installation Guide" page to see how to install it!
